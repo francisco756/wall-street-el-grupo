@@ -88,3 +88,14 @@ Se hizo en tres pasos:
    Resultado: 0 diferencias. Para comprobar que el script realmente detecta errores, se metió uno a propósito y lo marcó.
 2. **Lo que se ve en pantalla.** Con el chat reproducido entero se revisaron el panel de cada día en los 3 índices, los cierres del chat, los saltos, el resumen, la cinta de la portada, las cifras del análisis, la leyenda y el gráfico. Fueron 132 controles entre español e inglés: 0 diferencias.
 3. **A mano, los números que no salen de la tabla** (vienen de las fuentes del brief). Todos coinciden con el brief. Se corrigió una frase escrita por Claude: el panel del 11/11 decía "algunas más de 10%" y el brief dice "+10%". Quedó "algunas subieron 10%".
+
+**14. Publicación.**
+Elegiste publicar con GitHub + Vercel y guardar el proyecto en Documentos. Para hacerlo:
+- Claude preparó el repositorio: README, `.gitignore` y un `vercel.json` que publica solo la carpeta `sitio/`. Los cambios figuran con tu usuario de GitHub y un email anónimo.
+- Lo subió a github.com/francisco756/wall-street-el-grupo.
+- Vos lo importaste en Vercel con 4 clics, porque autorizar el acceso a tu GitHub es un permiso que solo podés dar vos. El conector oficial de Vercel solo permite consultar, no publicar.
+
+La página quedó en **https://wall-street-el-grupo.vercel.app**. Claude la revisó publicada: carga todo, sin errores, y los archivos del proceso no quedan expuestos.
+
+**15. Vista previa para compartir el link.**
+Se agregó una imagen de 1200×630 con el título y dos mensajes del chat, para que aparezca al pegar el link en WhatsApp, LinkedIn o un mail. Se genera desde una plantilla HTML con Edge sin ventana (`herramientas/`).

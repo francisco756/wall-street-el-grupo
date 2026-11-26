@@ -15,6 +15,9 @@ Los últimos 15 días de la bolsa de Estados Unidos (del 10 al 25 de noviembre d
 | `prototipo/` | La demo con las tres direcciones visuales que se usó para elegir el diseño. |
 | `guion/` | El guion en inglés, preparado para revisión. |
 | `bitacora.md` | Registro del proceso: qué se pidió, qué propuso Claude y qué se decidió. |
+| `herramientas/` | La plantilla y el script que generan la imagen de vista previa (`sitio/img/og.jpg`). |
+
+Publicada en **https://wall-street-el-grupo.vercel.app**
 
 ## Cómo verla en la compu
 

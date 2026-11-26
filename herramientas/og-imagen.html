@@ -1,0 +1,52 @@
+<!doctype html>
+<!-- Plantilla de la imagen de vista previa (1200×630) que aparece al compartir el link.
+     Se genera con: herramientas/generar-og.ps1  →  sitio/img/og.jpg -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;600&family=Geist:wght@400;600;800&display=block" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; }
+html, body { width: 1200px; height: 630px; overflow: hidden; background: #07090E; color: #EEF1F6; font-family: Geist, sans-serif; -webkit-font-smoothing: antialiased; }
+.card { position: relative; width: 1200px; height: 630px; overflow: hidden; padding: 70px 72px; }
+.glow { position: absolute; border-radius: 50%; }
+.g1 { left: -260px; top: -300px; width: 980px; height: 980px; background: radial-gradient(closest-side, rgba(110, 130, 190, .28), rgba(110, 130, 190, 0)); }
+.g2 { right: -200px; bottom: -380px; width: 980px; height: 980px; background: radial-gradient(closest-side, rgba(229, 62, 62, .32), rgba(229, 62, 62, 0)); }
+.line { position: absolute; left: 0; bottom: 0; width: 1200px; height: 300px; }
+h1 { position: relative; font: 800 88px/.93 Geist; letter-spacing: -.055em; }
+h1 span { display: block; color: #6E778A; }
+.t { position: relative; font: 400 27px/1.38 Geist; color: #A3ACBD; margin-top: 26px; max-width: 540px; }
+.meta { position: absolute; left: 72px; bottom: 58px; font: 500 19px 'Geist Mono'; color: #8A93A6; display: flex; gap: 14px; align-items: center; }
+.meta b { color: #FF6B6B; font-weight: 600; }
+.chat { position: absolute; right: 64px; top: 84px; width: 420px; display: flex; flex-direction: column; gap: 14px; }
+.m { display: flex; gap: 10px; align-items: flex-start; }
+.av { width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; font: 600 13px Geist; color: #fff; flex-shrink: 0; letter-spacing: -.02em; }
+.b { background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .09); border-radius: 6px 20px 20px 20px; padding: 10px 15px 12px; font: 20px/1.36 Geist; color: #E6EAF2; }
+.w { font: 600 15px Geist; margin-bottom: 3px; }
+.tick { display: flex; align-items: center; gap: 10px; font: 600 27px 'Geist Mono'; letter-spacing: -.02em; margin: 2px 0 4px; }
+.chip { font: 600 16px 'Geist Mono'; background: #FF6B6B; color: #2A0707; border-radius: 6px; padding: 2px 8px; }
+.sys { align-self: flex-end; font: 500 15px Geist; color: #E9C46A; background: rgba(233, 196, 106, .12); border-radius: 999px; padding: 8px 16px; white-space: nowrap; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="glow g1"></div>
+  <div class="glow g2"></div>
+  <svg class="line" viewBox="0 0 1200 300" preserveAspectRatio="none">
+    <polygon points="0,300 0,79.6 100,87.8 200,60 300,67.6 400,76.3 500,117.2 600,138.7 700,143.4 800,185.1 900,260 1000,167.8 1100,178 1200,183.2 1200,300" fill="rgba(255,107,107,.05)"/>
+    <polyline points="0,79.6 100,87.8 200,60 300,67.6 400,76.3 500,117.2 600,138.7 700,143.4 800,185.1 900,260 1000,167.8 1100,178 1200,183.2" fill="none" stroke="rgba(238,241,246,.16)" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="900" cy="260" r="6" fill="#FF6B6B"/>
+  </svg>
+
+  <h1>Wall Street,<span>the group chat</span></h1>
+  <p class="t">The last 15 days of the US stock market, told by the players themselves.</p>
+  <div class="meta"><span>Nov 10–25, 2026</span><span>·</span><span>S&amp;P 500 <b>−4.9%</b></span><span>·</span><span>EN / ES</span></div>
+
+  <div class="chat">
+    <div class="m"><span class="av" style="background:#7C3AED">NQ</span><div class="b"><div class="w" style="color:#B796FF">Nasdaq</div>🚨 Reuters: the SEC is reportedly looking into possible accounting issues at Nvidia</div></div>
+    <div class="m"><span class="av" style="background:#2563EB">S&amp;P</span><div class="b"><div class="w" style="color:#8FB4FF">S&amp;P 500</div><div class="tick">📊 6,910.39 <span class="chip">−3.7%</span></div>I'm now more than 10% below my record</div></div>
+    <div class="sys">S&amp;P 500 changed the group name to “Wall Street 📉”</div>
+  </div>
+</div>
+</body>
+</html>
