@@ -1,0 +1,90 @@
+# Bitácora del proceso
+
+Registro de cómo se hizo el proyecto con Claude: qué pediste, qué propuso Claude y qué decidiste. Sirve como material para la sección "Cómo lo hice con Claude" y para contarlo en la entrevista.
+
+---
+
+## Jueves 26 de noviembre de 2026
+
+**1. El brief.**
+Escribiste un brief completo (concepto, personajes, guion, datos verificados, fuentes) y pediste un plan antes de cualquier código, con las decisiones técnicas explicadas en criollo.
+
+**2. Verificación de los datos.**
+Claude recalculó todas las variaciones diarias de los tres índices a partir de los cierres y coincidieron con la tabla. También coincidieron los resúmenes (−9,3% del pico al piso, −4,9% al final, −8% del Dow y −10% del Nasdaq en la semana del 16 al 20).
+Marcó dos frases del guion que no coincidían con los datos:
+- 13/11, "semana +2,5%": el gráfico arranca el 9/11 y del 9 al 13 el S&P casi no se movió (+0,2%). La suba de la semana pasó el lunes 9 y no se vería.
+- 18/11, el Nasdaq dice "ya está en rojo otra vez", pero ese día cerró en verde (+0,42%).
+
+**3. Primera propuesta visual.**
+Claude propuso un chat estilo celular con azul marino y amarillo resaltador.
+Tu respuesta: no te cerraba; querías una sensación premium o innovadora.
+
+**4. Tres direcciones.**
+Claude armó tres alternativas, todas mostrando el mismo día (20/11):
+- A · Edición especial: premium clásico, estilo suplemento de diario financiero.
+- B · De noche: cinematográfico; la luz de fondo cambia con el mercado.
+- C · Sobre el gráfico: los mensajes cuelgan de la línea del S&P.
+Claude recomendó la C.
+
+**5. Demo funcionando.**
+Pediste ver algo de las tres para poder decidir. Claude armó una demo animada con tres días reales (19, 20 y 23/11) en los tres estilos, con un botón para cambiar entre ellos.
+
+**6. Volver a la consigna.**
+Compartiste el mail original. Claude lo leyó así: lo que se evalúa es cómo trabajás con IA y cómo comunicás. Propuso que la sección del proceso tenga peso propio y que el resumen quede fijado arriba del chat.
+
+**7. Elección: dirección B.**
+La C te pareció chata. Elegiste la B. Claude propuso sumarle a la B el gráfico que se dibuja junto con el chat, para no perder la relación causa-efecto.
+
+**8. Estructura final.**
+Preguntaste si un solo chat no quedaba corto. Decidiste:
+1. El chat primero, como gancho.
+2. Más abajo, un análisis fácil de leer, con animaciones al hacer scroll.
+3. La sección "Cómo lo hice con Claude", con la misma lógica.
+
+Sobre "los últimos 15 días": se va a explicar el criterio en la página. Queda la opción de sumar el viernes 27 como epílogo.
+
+**9. El stack.**
+Antes de construir preguntaste qué tecnología se iba a usar. Claude propuso HTML, CSS y JavaScript sin frameworks, explicó por qué no React ni Next.js para una sola página estática, y vos aprobaste.
+
+**10. La página completa.**
+Claude construyó la versión final en la dirección B:
+- Portada con el resumen "en 30 segundos" y los integrantes del grupo.
+- El chat de los 12 días, con el gráfico que se dibuja junto con cada cierre, la luz que cambia con el mercado, el temblor del 20 y el festejo del 23.
+- El análisis con animaciones al hacer scroll: cifras clave, los tres índices comparados en 3D, los cuatro motores y las cuatro lecciones.
+- "Cómo lo hice con Claude", con capturas reales de cada etapa (texto provisorio, para que lo reescribas).
+- Inglés por defecto y español con un botón; versión para celular con el análisis en un cajón.
+
+Decisión de diseño: solo modo oscuro, porque la dirección B es "de noche" por concepto.
+
+Las cifras del análisis (caída del pico al piso, peor y mejor día, racha de bajas) se calculan solas a partir de los cierres, para que no puedan contradecir los datos. Así apareció un dato nuevo: el S&P bajó **7 días seguidos**, del 12 al 20/11.
+
+**11. Primera revisión tuya.**
+Marcaste tres cosas:
+- La portada quedaba vacía a la derecha.
+- El celular parecía "petiso".
+- Con tantos días, el chat iba rápido y no se podía leer.
+
+Claude te dio opciones y elegiste:
+- **Portada:** un iPhone inclinado con la pantalla bloqueada, donde van apareciendo las notificaciones del grupo.
+- **Celular del chat:** con proporciones de iPhone (isla, botones laterales, barra de estado).
+- **Chat:** 8 días clave (10, 11, 12, 16, 19, 20, 23 y 25). Los otros 4 aparecen como un "salto" corto (⏩) y el gráfico los dibuja igual. El ritmo ahora depende del largo de cada mensaje, para que se pueda leer: el chat completo dura unos 2,8 minutos a velocidad normal.
+
+De paso, quedaron fuera del chat las dos frases con dudas: la de la semana +2,5% (13/11) y la del Nasdaq "en rojo" (18/11).
+
+**12. Fecha y hora reales.**
+Pediste que el iPhone de la portada mostrara la fecha y la hora del momento. Ahora las toma del reloj de quien mira la página, en el formato de cada idioma.
+
+**13. Revisión final de números.**
+Se hizo en tres pasos:
+
+1. **Un script que se puede volver a correr** (`verificacion/verificar-numeros.js`). Hace 360 controles:
+   - los cierres de los 3 índices contra la tabla del brief;
+   - las variaciones diarias;
+   - los cierres del chat contra el guion;
+   - 20 afirmaciones del brief que se pueden calcular: pico, piso, −9,3%, −4,9%, el −8% del Dow, el −10% del Nasdaq, las rachas en baja, el Dow arriba de 50.000…;
+   - que los números sean los mismos en español y en inglés, en 236 textos;
+   - que haya un texto por cada mensaje del chat.
+
+   Resultado: 0 diferencias. Para comprobar que el script realmente detecta errores, se metió uno a propósito y lo marcó.
+2. **Lo que se ve en pantalla.** Con el chat reproducido entero se revisaron el panel de cada día en los 3 índices, los cierres del chat, los saltos, el resumen, la cinta de la portada, las cifras del análisis, la leyenda y el gráfico. Fueron 132 controles entre español e inglés: 0 diferencias.
+3. **A mano, los números que no salen de la tabla** (vienen de las fuentes del brief). Todos coinciden con el brief. Se corrigió una frase escrita por Claude: el panel del 11/11 decía "algunas más de 10%" y el brief dice "+10%". Quedó "algunas subieron 10%".
