@@ -1,0 +1,205 @@
+<title>Wall Street, the group chat</title>
+<!-- Generado por herramientas/armar-artifact.js a partir de sitio/index.html. No editar a mano. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@300..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+
+<header class="top">
+  <a class="brand" href="#inicio" id="brand"></a>
+  <nav class="nav" aria-label="Secciones">
+    <a href="#chat" data-t="nav.chat"></a>
+    <a href="#analisis" data-t="nav.analisis"></a>
+    <a href="#proceso" data-t="nav.proceso"></a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language / Idioma">
+    <button type="button" data-lang="en">EN</button>
+    <button type="button" data-lang="es">ES</button>
+  </div>
+</header>
+
+<main>
+
+  <!-- Portada -->
+  <section class="hero" id="inicio">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-in">
+      <div class="hero-copy">
+        <h1 class="hero-t" id="heroT"></h1>
+        <p class="hero-b" data-t="hero.bajada"></p>
+        <div class="hero-cta">
+          <button type="button" class="btn-main" id="abrir">
+            <span data-t="hero.abrir"></span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+          </button>
+          <a class="btn-link" href="#analisis" data-t="hero.saltar"></a>
+        </div>
+        <div class="hero-sum">
+          <div class="hero-sum-t">📌 <span data-t="hero.resumenTitulo"></span></div>
+          <p data-t="resumen.0"></p>
+          <p data-t="resumen.1"></p>
+        </div>
+        <p class="hero-p" data-t="hero.periodo"></p>
+        <ul class="cast" id="cast"></ul>
+      </div>
+
+      <!-- iPhone con la pantalla bloqueada y las notificaciones del grupo -->
+      <div class="hero-phone" id="heroPhone" role="button" tabindex="0">
+        <div class="hero-float">
+          <div class="iphone">
+            <span class="ip-btn ip-act" aria-hidden="true"></span><span class="ip-btn ip-vu" aria-hidden="true"></span><span class="ip-btn ip-vd" aria-hidden="true"></span><span class="ip-btn ip-pw" aria-hidden="true"></span>
+            <div class="ip-screen lock">
+              <div class="ip-status" aria-hidden="true"><span class="ip-time"></span><span class="ip-island"></span><span class="ip-icons"></span></div>
+              <svg class="lock-art" id="lockArt" viewBox="0 0 300 200" preserveAspectRatio="none" aria-hidden="true"></svg>
+              <div class="lock-date" id="lockDate"></div>
+              <div class="lock-time" id="lockTime"></div>
+              <div class="notifs" id="notifs" aria-hidden="true"></div>
+              <div class="lock-bottom" aria-hidden="true">
+                <span><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2h8l-1 6v12a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2V8z"/><path d="M12 12v2"/></svg></span>
+                <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.5"/></svg></span>
+              </div>
+              <span class="ip-home" aria-hidden="true"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="tape" aria-hidden="true"><div class="tape-in" id="tape"></div></div>
+  </section>
+
+  <!-- El chat -->
+  <section class="chat" id="chat">
+    <div class="glow g-n" id="glowN" aria-hidden="true"></div>
+    <div class="glow g-r" id="glowR" aria-hidden="true"></div>
+    <div class="glow g-g" id="glowG" aria-hidden="true"></div>
+    <div class="ghost" id="ghost" aria-hidden="true"></div>
+
+    <div class="stage">
+      <div class="phone-wrap" id="phoneWrap">
+        <div class="iphone phone">
+          <span class="ip-btn ip-act" aria-hidden="true"></span><span class="ip-btn ip-vu" aria-hidden="true"></span><span class="ip-btn ip-vd" aria-hidden="true"></span><span class="ip-btn ip-pw" aria-hidden="true"></span>
+          <div class="ip-screen screen">
+            <div class="ip-status" aria-hidden="true"><span class="ip-time"></span><span class="ip-island"></span><span class="ip-icons"></span></div>
+            <div class="ph-head">
+              <span class="ph-back" aria-hidden="true"><svg width="11" height="18" viewBox="0 0 11 18" fill="none" stroke="#8FB4FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2L2 9l7 7"/></svg></span>
+              <span class="ph-gav" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="#C9D0DC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15l4-5 3 3 6-8"/></svg></span>
+              <div class="ph-gt">
+                <div><span class="ph-gname" id="gname"></span></div>
+                <div class="ph-gsub" id="gsub"></div>
+              </div>
+            </div>
+            <button type="button" class="pinned" id="pinned" aria-expanded="false">
+              <span class="pin-ic" aria-hidden="true">📌</span>
+              <span class="pin-txt"><b data-t="chatUi.fijado"></b><span id="pinTxt"></span></span>
+            </button>
+            <div class="feed" id="feed" aria-live="polite"><div class="feed-in" id="feedIn"></div></div>
+            <div class="ph-input"><span data-t="chatUi.entrada"></span></div>
+            <span class="ip-home" aria-hidden="true"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="side">
+      <aside class="panel" id="panel">
+        <button type="button" class="drawer-h" id="drawerH" aria-expanded="false" aria-controls="panelIn">
+          <span class="grip" aria-hidden="true"></span>
+          <span class="dh-row"><span data-t="panel.analisisDia"></span><span class="dh-num" id="dhNum"></span></span>
+        </button>
+        <div class="panel-in" id="panelIn">
+          <div class="p-date" id="pDate"></div>
+          <h2 class="p-head" id="pHead"></h2>
+          <div class="p-num"><span class="p-big" id="pBig"></span><span class="p-sub" id="pSub"></span></div>
+          <div class="p-seg" id="pSeg" role="group">
+            <button type="button" data-ix="sp" data-t="indices.sp"></button>
+            <button type="button" data-ix="nasdaq" data-t="indices.nasdaq"></button>
+            <button type="button" data-ix="dow" data-t="indices.dow"></button>
+          </div>
+          <svg class="p-chart" id="pChart" viewBox="0 0 440 170" aria-hidden="true"></svg>
+          <div class="p-txt" id="pTxt">
+            <h3 data-t="panel.que"></h3><p id="pQue"></p>
+            <h3 data-t="panel.porque"></h3><p id="pPor"></p>
+          </div>
+        </div>
+      </aside>
+
+      <div class="ctl" id="ctl">
+        <button type="button" class="pp" id="pp"></button>
+        <div class="spd" role="group" id="spd">
+          <button type="button" data-spd="1">1x</button>
+          <button type="button" data-spd="2">2x</button>
+        </div>
+        <button type="button" class="nx" id="nx"><span data-t="ctl.siguiente"></span> <span aria-hidden="true">→</span></button>
+        <a class="skip" id="skip" href="#analisis"><span data-t="ctl.saltar"></span> <span aria-hidden="true">↓</span></a>
+        <div class="tl" id="tl"></div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- El análisis -->
+  <section class="sec ana" id="analisis">
+    <header class="sec-h">
+      <h2 data-t="ana.titulo"></h2>
+      <p data-t="ana.bajada"></p>
+    </header>
+
+    <div class="stats" id="stats"></div>
+
+    <article class="blk blk-idx" id="blkIdx" data-rv="blk-idx">
+      <div class="blk-t">
+        <h3 data-t="ana.b1.titulo"></h3>
+        <p data-t="ana.b1.texto"></p>
+      </div>
+      <div class="idx-3d" data-progress>
+        <div class="idx-plane"><svg id="idxChart" viewBox="0 0 720 340" aria-hidden="true"></svg></div>
+      </div>
+      <div class="idx-legend" id="idxLegend"></div>
+      <p class="note">* <span data-t="ana.b1.nota"></span></p>
+    </article>
+
+    <article class="blk">
+      <div class="blk-t">
+        <h3 data-t="ana.b2.titulo"></h3>
+        <p data-t="ana.b2.bajada"></p>
+      </div>
+      <div class="motores" id="motores"></div>
+    </article>
+
+    <article class="blk">
+      <div class="blk-t"><h3 data-t="ana.b3.titulo"></h3></div>
+      <ol class="lecciones" id="lecciones"></ol>
+    </article>
+  </section>
+
+  <!-- Cómo lo hice con Claude -->
+  <section class="sec proc" id="proceso">
+    <header class="sec-h">
+      <h2><span data-t="proc.titulo"></span></h2>
+      <span class="draft" id="draft" data-t="proc.borradorEtiqueta"></span>
+      <p data-t="proc.bajada"></p>
+    </header>
+    <div class="steps-wrap" id="stepsWrap">
+      <span class="steps-line" aria-hidden="true"><i id="stepsFill"></i></span>
+      <ol class="steps" id="steps"></ol>
+    </div>
+  </section>
+
+  <!-- Fuentes -->
+  <section class="sec src" id="fuentes">
+    <h2 data-t="fuentes.titulo"></h2>
+    <div class="src-list" id="fuentesList"></div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <p data-t="pie.aviso"></p>
+  <p data-t="pie.hecho"></p>
+</footer>
+
+<div class="pop" id="pop" role="tooltip" hidden></div>
+
+<script src="datos/datos.js"></script>
+<script src="textos/es.js"></script>
+<script src="textos/en.js"></script>
+<script src="app.js"></script>

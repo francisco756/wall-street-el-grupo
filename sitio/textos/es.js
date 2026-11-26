@@ -319,7 +319,7 @@ window.TEXTOS.es = {
       { titulo: 'Tres caminos', texto: 'Claude armó tres direcciones distintas sobre el mismo día: edición especial, de noche y sobre el gráfico.', img: 'proceso-2.jpg', pie: 'Las tres direcciones, mostrando el viernes 20.' },
       { titulo: 'Decidir viendo, no imaginando', texto: 'Para elegir, pedí una demo de las tres funcionando. Elegí "De noche", aunque Claude recomendaba otra.', img: 'proceso-3.jpg', pie: 'La demo animada con los tres estilos.' },
       { titulo: 'Volver a la consigna', texto: 'Releímos el mail: el tema era una excusa para ver cómo trabajo con IA y cómo comunico. Por eso sumé el análisis y esta sección.' },
-      { titulo: 'Cómo está hecha', texto: 'HTML, CSS y JavaScript, sin frameworks: carga rápido y no depende de nada externo. Los textos en español y en inglés están en archivos separados del código. Publicada en Vercel.' }
+      { titulo: 'Cómo está hecha', texto: 'HTML, CSS y JavaScript, sin frameworks: carga rápido y no depende de nada externo. Los textos en español y en inglés están en archivos separados del código. Publicada en Vercel y también como Artifact dentro de Claude.' }
     ]
   },
 

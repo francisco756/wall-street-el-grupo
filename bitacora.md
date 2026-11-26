@@ -99,3 +99,13 @@ La página quedó en **https://wall-street-el-grupo.vercel.app**. Claude la revi
 
 **15. Vista previa para compartir el link.**
 Se agregó una imagen de 1200×630 con el título y dos mensajes del chat, para que aparezca al pegar el link en WhatsApp, LinkedIn o un mail. Se genera desde una plantilla HTML con Edge sin ventana (`herramientas/`).
+
+**16. También como Artifact de Claude.**
+Preguntaste si se podía publicar como Artifact. La recomendación de Claude fue sumarlo como complemento y dejar Vercel como link principal, porque es público y no pide iniciar sesión. Vos lo aprobaste.
+
+Para publicarlo hubo que adaptar tres cosas:
+- La página va sin el esqueleto HTML, que Claude agrega solo. Un script la arma a partir de `sitio/index.html`, así que hay una sola página que mantener.
+- La barra de arriba deja lugar a la isla del iPhone.
+- Las secciones con animación al hacer scroll solo se esconden si el navegador puede revelarlas; si no, se ven desde el principio.
+
+Los dos últimos ajustes también mejoraron la versión de Vercel. Además, el último paso de "Cómo lo hice" ahora menciona que la página está publicada dentro de Claude.

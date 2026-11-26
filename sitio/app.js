@@ -732,6 +732,8 @@
         $$('[data-count]', n).forEach(countStat);
       });
     }, { threshold: .22, rootMargin: '0px 0px -8% 0px' });
+    // Solo si se pueden revelar, las secciones arrancan escondidas (ver estilos.css)
+    if (!RM) document.documentElement.classList.add('rv-on');
   }
 
   function peakTrough(ix) {

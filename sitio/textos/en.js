@@ -316,7 +316,7 @@ window.TEXTOS.en = {
       { titulo: 'Three directions', texto: 'Claude built three different directions around the same day: special edition, night mode, and on the chart.', img: 'proceso-2.jpg', pie: 'The three directions, all showing Friday the 20th.' },
       { titulo: 'Decide by seeing, not imagining', texto: 'To choose, I asked for a working demo of all three. I picked "Night", even though Claude recommended a different one.', img: 'proceso-3.jpg', pie: 'The animated demo with all three styles.' },
       { titulo: 'Back to the brief', texto: 'We reread the email: the topic was just an excuse to see how I work with AI and how I communicate. That\'s why I added the analysis and this section.' },
-      { titulo: 'How it\'s built', texto: 'HTML, CSS and JavaScript, no frameworks: it loads fast and depends on nothing external. The Spanish and English texts live in files separate from the code. Hosted on Vercel.' }
+      { titulo: 'How it\'s built', texto: 'HTML, CSS and JavaScript, no frameworks: it loads fast and depends on nothing external. The Spanish and English texts live in files separate from the code. Hosted on Vercel, and also published as an Artifact inside Claude.' }
     ]
   },
 
