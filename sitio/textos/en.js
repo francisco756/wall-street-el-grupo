@@ -302,12 +302,11 @@ window.TEXTOS.en = {
   },
 
   /* ---------------- How I made it with Claude ----------------
-     TEXTO PROVISORIO: reemplazalo con tus palabras.
-     Cuando termines, cambiá  borrador: true  por  borrador: false */
+     Para marcarlo como borrador otra vez: borrador: true */
   proc: {
     titulo: 'How I made this with Claude',
     bajada: 'The brief said to use Claude exclusively. This is the path, with the decisions I made at each step.',
-    borrador: true,
+    borrador: false,
     borradorEtiqueta: 'Draft text',
     pasos: [
       { titulo: 'A brief first', texto: 'Before asking for anything, I wrote a brief with the concept, the characters, the script and the data. I asked Claude for a plan, and to explain every technical decision in plain language.' },
@@ -316,6 +315,8 @@ window.TEXTOS.en = {
       { titulo: 'Three directions', texto: 'Claude built three different directions around the same day: special edition, night mode, and on the chart.', img: 'proceso-2.jpg', pie: 'The three directions, all showing Friday the 20th.' },
       { titulo: 'Decide by seeing, not imagining', texto: 'To choose, I asked for a working demo of all three. I picked "Night", even though Claude recommended a different one.', img: 'proceso-3.jpg', pie: 'The animated demo with all three styles.' },
       { titulo: 'Back to the brief', texto: 'We reread the email: the topic was just an excuse to see how I work with AI and how I communicate. That\'s why I added the analysis and this section.' },
+      { titulo: 'Seeing it with fresh eyes', texto: 'Once the page was built, I flagged what wasn\'t working: the cover felt empty, the phone didn\'t look real, and the chat moved too fast to read. Claude gave me options, and I chose an iPhone with notifications, 8 key days with skips, and a pace designed for reading.' },
+      { titulo: 'Check every number', texto: 'Before publishing, I asked for every number to be checked. Claude wrote a script that compares the page against the verified data: 360 checks, plus 132 on what actually shows on screen, in both languages. It caught one of its own sentences overstating a figure, and we fixed it.' },
       { titulo: 'How it\'s built', texto: 'HTML, CSS and JavaScript, no frameworks: it loads fast and depends on nothing external. The Spanish and English texts live in files separate from the code. Hosted on Vercel, and also published as an Artifact inside Claude.' }
     ]
   },

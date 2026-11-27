@@ -109,3 +109,8 @@ Para publicarlo hubo que adaptar tres cosas:
 - Las secciones con animación al hacer scroll solo se esconden si el navegador puede revelarlas; si no, se ven desde el principio.
 
 Los dos últimos ajustes también mejoraron la versión de Vercel. Además, el último paso de "Cómo lo hice" ahora menciona que la página está publicada dentro de Claude.
+
+## Viernes 27 de noviembre de 2026
+
+**17. Lista para enviar.**
+Pediste dejarla lista para mandarla. Claude cerró el texto de "Cómo lo hice con Claude" a partir de esta bitácora, en primera persona y en los dos idiomas, y le sumó dos pasos: tu revisión con la página ya armada y la revisión final de números. Se sacó la etiqueta "Texto provisorio" y se publicó en Vercel y en el Artifact. El guion para presentarla en la entrevista queda para después.

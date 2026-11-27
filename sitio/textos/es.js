@@ -304,13 +304,12 @@ window.TEXTOS.es = {
   },
 
   /* ---------------- Cómo lo hice con Claude ----------------
-     TEXTO PROVISORIO: reemplazalo con tus palabras.
-     Cuando termines, cambiá  borrador: true  por  borrador: false
-     y desaparece la etiqueta "Texto provisorio". */
+     Si alguna vez querés marcarlo como borrador otra vez, cambiá
+     borrador: false  por  borrador: true  (aparece la etiqueta "Texto provisorio"). */
   proc: {
     titulo: 'Cómo lo hice con Claude',
     bajada: 'La consigna pedía usar exclusivamente Claude. Este es el recorrido, con las decisiones que tomé en cada paso.',
-    borrador: true,
+    borrador: false,
     borradorEtiqueta: 'Texto provisorio',
     pasos: [
       { titulo: 'Primero, un brief', texto: 'Antes de pedir nada, escribí un brief con el concepto, los personajes, el guion y los datos. Le pedí a Claude un plan y que me explicara cada decisión técnica en criollo.' },
@@ -319,6 +318,8 @@ window.TEXTOS.es = {
       { titulo: 'Tres caminos', texto: 'Claude armó tres direcciones distintas sobre el mismo día: edición especial, de noche y sobre el gráfico.', img: 'proceso-2.jpg', pie: 'Las tres direcciones, mostrando el viernes 20.' },
       { titulo: 'Decidir viendo, no imaginando', texto: 'Para elegir, pedí una demo de las tres funcionando. Elegí "De noche", aunque Claude recomendaba otra.', img: 'proceso-3.jpg', pie: 'La demo animada con los tres estilos.' },
       { titulo: 'Volver a la consigna', texto: 'Releímos el mail: el tema era una excusa para ver cómo trabajo con IA y cómo comunico. Por eso sumé el análisis y esta sección.' },
+      { titulo: 'Mirarla como alguien de afuera', texto: 'Con la página armada, marqué lo que no funcionaba: la portada quedaba vacía, el celular no parecía real y el chat iba demasiado rápido para leerlo. Claude me dio opciones y elegí un iPhone con notificaciones, 8 días clave con saltos y un ritmo pensado para leer.' },
+      { titulo: 'Revisar cada número', texto: 'Antes de publicar, pedí revisar todos los números. Claude armó un script que compara la página con los datos verificados: 360 controles, más 132 sobre lo que se ve en pantalla, en los dos idiomas. Encontró una frase suya que exageraba un dato y la corregimos.' },
       { titulo: 'Cómo está hecha', texto: 'HTML, CSS y JavaScript, sin frameworks: carga rápido y no depende de nada externo. Los textos en español y en inglés están en archivos separados del código. Publicada en Vercel y también como Artifact dentro de Claude.' }
     ]
   },
