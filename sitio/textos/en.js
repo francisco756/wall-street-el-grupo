@@ -64,6 +64,7 @@ window.TEXTOS.en = {
 
   chatUi: {
     grupo: 'Wall Street',
+    introSub: '8 players · 12 days of messages',
     escribiendo: '{n} is typing…',
     visto: 'Seen by {n} · no reply',
     entrada: 'Only market movers can send messages',

@@ -151,7 +151,18 @@ h1, h2, h3, h4, p { margin: 0; }
 .pin-txt b { color: var(--sys); font-weight: 600; margin-right: 6px; }
 .pin-txt em { font-style: normal; display: block; margin-top: 4px; }
 .pinned[aria-expanded="false"] .pin-txt em { display: inline; margin: 0 0 0 4px; }
-.feed { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none; }
+/* Fondo de chat con dibujitos del mundo de la bolsa (velas, línea, moneda, flecha) */
+.feed {
+  flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' fill='none' stroke='%23FFFFFF' stroke-opacity='.055' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 12v30M14 20h8v13h-8z'/%3E%3Cpath d='M56 40l10-10 8 6 14-14'/%3E%3Cpath d='M96 66v32M92 74h8v12h-8z'/%3E%3Ccircle cx='30' cy='92' r='6'/%3E%3Cpath d='M66 82v16M61 93l5 5 5-5'/%3E%3C/svg%3E");
+  background-size: 120px 120px;
+}
+.ph-intro { position: absolute; left: 50%; top: 54%; transform: translate(-50%, -50%); z-index: 3; width: 78%; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; padding: 22px 18px 20px; border-radius: 22px; background: rgba(20, 26, 38, .9); border: 1px solid var(--line-2); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-shadow: 0 24px 50px -24px rgba(0, 0, 0, .9); }
+.ph-intro[hidden] { display: none; }
+.ph-intro-av { width: 60px; height: 60px; border-radius: 50%; background: rgba(255, 255, 255, .08); display: grid; place-items: center; margin-bottom: 6px; }
+.ph-intro-t { font: 650 19px var(--f); letter-spacing: -.01em; }
+.ph-intro-s { font: 13px/1.4 var(--f); color: var(--tx-2); }
+.ph-intro-btn { margin-top: 10px; display: inline-flex; align-items: center; gap: 8px; background: var(--tx); color: var(--bg); font: 600 14px var(--f); padding: 10px 18px; border-radius: 999px; }
 .feed::-webkit-scrollbar { display: none; }
 .feed-in { min-height: 100%; display: flex; flex-direction: column; justify-content: flex-end; gap: 6px; padding: 10px 10px 14px; }
 .ph-input { flex-shrink: 0; padding: 8px 12px calc(var(--w) * .085); border-top: 1px solid var(--line); background: rgba(255, 255, 255, .02); }
@@ -221,7 +232,7 @@ h1, h2, h3, h4, p { margin: 0; }
 .m.cont { margin-top: -2px; }
 .m.cont > .av { visibility: hidden; }
 .m.has-r { margin-bottom: 12px; }
-.bub { background: rgba(255, 255, 255, .07); border: 1px solid rgba(255, 255, 255, .06); border-radius: 4px 15px 15px 15px; padding: 5px 10px 6px; font: 13px/1.4 var(--f); color: #E6EAF2; position: relative; overflow-wrap: anywhere; }
+.bub { background: #182031; border: 1px solid rgba(255, 255, 255, .08); border-radius: 4px 15px 15px 15px; padding: 5px 10px 6px; font: 13px/1.4 var(--f); color: #EEF2F8; position: relative; overflow-wrap: anywhere; box-shadow: 0 1px 0 rgba(0, 0, 0, .35); }
 .m.cont .bub { border-radius: 15px; }
 .who { font: 600 11.5px var(--f); margin-bottom: 1px; }
 .react { position: absolute; left: 8px; bottom: -13px; background: #1A2030; border: 1px solid rgba(255, 255, 255, .1); border-radius: 999px; font-size: 11px; line-height: 1.5; padding: 0 6px; white-space: nowrap; }
@@ -419,7 +430,12 @@ h1, h2, h3, h4, p { margin: 0; }
   .hero-in { grid-template-columns: 1fr; }
   .hero-phone { display: none; }
 
-  .chat { height: 100svh; min-height: 560px; padding: var(--top-h) 0 52px; justify-content: flex-start; }
+  /* En el celular, el chat ocupa toda la pantalla como una app: la barra de la
+     página se esconde mientras el chat está a la vista (app.js agrega .en-chat). */
+  html { scroll-snap-type: y proximity; }
+  .top { transition: transform .35s var(--ease); }
+  body.en-chat .top { transform: translateY(-100%); }
+  .chat { height: 100svh; min-height: 560px; padding: 0 0 52px; justify-content: flex-start; scroll-snap-align: start; border-top: 0; background: #080B12; }
   .glow { left: 50%; width: 760px; height: 760px; }
   .ghost { font-size: 46vw; }
   .stage { display: flex; flex-direction: column; flex: 1; min-height: 0; max-width: none; position: static; gap: 0; }
@@ -427,10 +443,22 @@ h1, h2, h3, h4, p { margin: 0; }
   .phone-wrap { flex: 1; min-height: 0; perspective: none; }
   .phone.iphone { width: 100%; height: 100%; aspect-ratio: auto; border-radius: 0; padding: 0; transform: none; box-shadow: none; background: transparent; }
   .phone .ip-btn, .phone .ip-status, .phone .ip-home, .ph-input { display: none; }
-  .screen { border-radius: 0; background: rgba(11, 15, 24, .78); }
-  .ph-head { padding: 10px 14px; }
-  .feed-in { padding: 10px 12px 14px; }
-  .bub { font-size: 14px; }
+  .screen { border-radius: 0; background: rgba(11, 15, 24, .82); }
+  .ph-head { padding: calc(env(safe-area-inset-top, 0px) + 12px) 14px 11px 10px; background: #0F1420; border-bottom-color: var(--line-2); }
+  .ph-gav { width: 40px; height: 40px; }
+  .ph-gname { font-size: 17px; }
+  .ph-gsub { font-size: 12.5px; }
+  .pinned { font-size: 12.5px; padding: 9px 14px; }
+  .feed-in { padding: 12px 12px 16px; gap: 8px; }
+  .m { max-width: 92%; }
+  .bub { font-size: 15px; padding: 7px 12px 8px; }
+  .who { font-size: 12.5px; }
+  .m-date, .m-sys { font-size: 12px; }
+  .m-seen { font-size: 12px; }
+  .tick .n { font-size: 19px; }
+  .chip { font-size: 12px; }
+  .sk-t { font-size: 13.5px; }
+  .ph-intro-t { font-size: 21px; }
 
   .ctl { margin: 0; padding: 8px 12px; gap: 8px; flex-wrap: nowrap; border-top: 1px solid var(--line); background: var(--bg); z-index: 5; }
   .pp { width: 36px; height: 36px; }

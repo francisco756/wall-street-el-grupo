@@ -65,6 +65,7 @@ window.TEXTOS.es = {
 
   chatUi: {
     grupo: 'Wall Street',
+    introSub: '8 protagonistas · 12 días de mensajes',
     escribiendo: '{n} está escribiendo…',
     visto: 'Visto por {n} · sin respuesta',
     entrada: 'Solo los protagonistas del mercado pueden escribir',

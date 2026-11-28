@@ -519,6 +519,7 @@
     el.tl.innerHTML = ALL.map(p => `<button type="button" data-si="${p.si}" aria-label="${esc(fill(T.ctl.dia, { fecha: T.dias[p.id].fecha }))}">${dnum(p.id)}</button>`).join('');
   }
   function syncCtl() {
+    $('#phIntro').hidden = S.started;
     const playingNow = S.playing && S.started && !S.ended;
     el.pp.innerHTML = S.ended ? ICON.replay : (playingNow ? ICON.pause : ICON.play);
     el.pp.setAttribute('aria-label', S.ended ? T.ctl.repetir : (playingNow ? T.ctl.pausa : T.ctl.play));
@@ -573,6 +574,7 @@
     setTimeout(start, RM ? 0 : 700);
   }
   $('#abrir').addEventListener('click', openChat);
+  $('#phIntroBtn').addEventListener('click', start);
   $('#heroPhone').addEventListener('click', openChat);
   $('#heroPhone').addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openChat(); } });
 
@@ -581,6 +583,7 @@
     new IntersectionObserver(entries => {
       entries.forEach(en => {
         const r = en.intersectionRatio;
+        document.body.classList.toggle('en-chat', r >= .55);
         if (r >= .55) {
           if (!S.started) start();
           else if (S.autoPaused && !S.ended) { S.playing = true; S.autoPaused = false; syncCtl(); }
