@@ -30,12 +30,13 @@
   const IXS = ['sp', 'nasdaq', 'dow'];
 
   /* ---------------- idioma ---------------- */
-  let lang = 'en';
+  // Idioma inicial: español. Si el visitante ya eligió otro, se respeta su elección.
+  let lang = 'es';
   try {
     const q = new URLSearchParams(location.search).get('lang');
     const s = localStorage.getItem('ws-lang');
-    lang = (q === 'es' || q === 'en') ? q : (s === 'es' || s === 'en') ? s : 'en';
-  } catch (e) { /* sin almacenamiento: queda en inglés */ }
+    lang = (q === 'es' || q === 'en') ? q : (s === 'es' || s === 'en') ? s : 'es';
+  } catch (e) { /* sin almacenamiento: queda en español */ }
   let T = TX[lang];
 
   /* ---------------- utilidades ---------------- */

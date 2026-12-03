@@ -15,10 +15,9 @@ Los últimos 15 días de la bolsa de Estados Unidos (del 10 al 25 de noviembre d
 | `prototipo/` | La demo con las tres direcciones visuales que se usó para elegir el diseño. |
 | `guion/` | El guion en inglés, preparado para revisión. |
 | `bitacora.md` | Registro del proceso: qué se pidió, qué propuso Claude y qué se decidió. |
-| `herramientas/` | Scripts: la imagen de vista previa (`generar-og.ps1`) y la versión para Artifact de Claude (`armar-artifact.js`). |
-| `artifact/` | La página preparada para publicarse como Artifact de Claude (se genera a partir de `sitio/index.html`). |
+| `herramientas/` | La plantilla y el script que generan la imagen de vista previa (`generar-og.ps1`). |
 
-Publicada en **https://wall-street-el-grupo.vercel.app** y, además, como Artifact dentro de Claude.
+Publicada en **https://wall-street-el-grupo.vercel.app** y, además, como Artifact dentro de Claude, con los mismos archivos de `sitio/`. Arranca en español; el botón EN la pasa a inglés.
 
 ## Cómo verla en la compu
 

@@ -114,3 +114,11 @@ Los dos últimos ajustes también mejoraron la versión de Vercel. Además, el �
 
 **17. Lista para enviar.**
 Pediste dejarla lista para mandarla. Claude cerró el texto de "Cómo lo hice con Claude" a partir de esta bitácora, en primera persona y en los dos idiomas, y le sumó dos pasos: tu revisión con la página ya armada y la revisión final de números. Se sacó la etiqueta "Texto provisorio" y se publicó en Vercel y en el Artifact. El guion para presentarla en la entrevista queda para después.
+
+**18. Chat más claro en el celular.**
+Marcaste que en el celular el chat no se notaba. Claude le sumó un fondo propio con dibujitos, burbujas con más contraste y letra más grande. También hizo que el chat ocupe toda la pantalla al llegar y puso una tarjeta de bienvenida en lugar de la pantalla vacía.
+
+## Jueves 3 de diciembre de 2026
+
+**19. Español primero.**
+Pediste que la página arranque en español. Ahora abre en español, con el botón EN para pasarla a inglés; si alguien ya eligió un idioma, se respeta. La vista previa del link (título, descripción e imagen) también pasó a español. El Artifact ahora se publica con los mismos archivos de `sitio/`, así que se eliminó la copia adaptada.
